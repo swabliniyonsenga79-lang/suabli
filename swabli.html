@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swabli collection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fafafa;
+        }
+
+        header {
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px 40px;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        header span:nth-child(1) {
+            color: red;
+        }
+        header span:nth-child(2) {
+            color: orange;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 40px;
+        }
+
+        .item {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .item h2 {
+            color: orange;
+            margin: 15px 0 5px;
+        }
+
+        .item p {
+            color: black;
+            font-size: 0.9rem;
+        }
+
+        .price {
+            color: orange;
+            font-weight: bold;
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        .add {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: orange;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .add:hover {
+            opacity: 0.9;
+        }
+
+        .icon {
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="flex:1; font-size:2rem; font-weight:bold;">
+            <span style="color:red;">Shop</span><span style="color:orange;">ier</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:20px; font-size:1.1rem;">
+            <span style="font-size:1.5rem; cursor:pointer;">👜</span> Market
+            <span style="font-size:1.5rem; cursor:pointer;">🛒</span>
+        </div>
+    </header>
+
+    <div style="display:flex; justify-content:space-between; align-items:center; padding:0 40px; margin-top:-20px;">
+        <div style="display:flex; gap:15px;">
+            <button style="padding:8px 16px; border:none; background:orange; color:white; border-radius:6px; cursor:pointer;">ALL</button>
+            <button style="padding:8px 16px; border:none; background:#eee; color:black; border-radius:6px; cursor:pointer;">BMW collection</button>
+            <button style="padding:8px 16px; border:none; background:#eee; color:black; border-radius:6px; cursor:pointer;">porche's collection</button>
+            <button style="padding:8px 16px; border:none; background:#eee; color:black; border-radius:6px; cursor:pointer;">Mercedes benz</button>
+        </div>
+
+        <input type="text" placeholder="Search products..." style="padding:10px 15px; width:250px; border-radius:8px; border:1px solid #ccc;">
+    </div>
+
+    <div class="container">
+
+        <div class="item">
+            <img src="2025_bmw_m4-cs_coupe_base_fq_oem_2_600.avif" alt="BMW" />
+            <h2>BMW</h2>
+            <p>BMW — the ultimate driving machine that blends luxury, performance, and innovation.</p>
+            <div class="price">$80,000</div>
+            <button class="add"><span class="icon">🛒</span>Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src="Porsche-911-GT3-RS-1.jpg" alt="Porsche-911" />
+            <h2>Porsche-911</h2>
+            <p>Porsche 911 — a timeless icon of speed, precision, and pure driving passion.</p>
+            <div class="price">$350,000</div>
+            <button class="add"><span class="icon">🛒</span>Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src="hJ56ComywWhrIGttyhCCgtSD7O2Dt9rdUjUAQm2Y.jpg" alt="Mercedes" />
+            <h2>Mercedes</h2>
+            <p>Mercedes-Benz — the definition of elegance, power, and advanced automotive engineering.</p>
+            <div class="price">$150,000</div>
+            <button class="add"><span class="icon">🛒</span>Add to Cart</button>
+        </div>
+
+    </div>
+</body>
+</html>
